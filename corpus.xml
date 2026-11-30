@@ -1,31 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<teiCorpus xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
+<dracorCorpus xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
     <fileDesc>
       <titleStmt>
         <title>Estonian Drama Corpus</title>
+        <editor>Ove Üllar Viesemann</editor>
+        <editor>Botond Szemes</editor>
       </titleStmt>
       <publicationStmt>
         <publisher>DraCor</publisher>
-        <idno type="URI" xml:base="https://dracor.org/">est</idno>
-        <idno type="repo">https://github.com/dracor-org/estdracor</idno>
+        <idno>est</idno>
+        <ref type="repo" target="https://github.com/dracor-org/estdracor"/>
         <availability>
           <licence target="https://creativecommons.org/share-your-work/public-domain/cc0/">
             CC0
           </licence>
         </availability>
       </publicationStmt>
+      <sourceDesc>
+        <p>See source information in individual TEI files.</p>
+      </sourceDesc>
     </fileDesc>
     <encodingDesc>
       <projectDesc>
         <p>
-          Edited by Ove Üllar Viesemann and Botond Szemes from the <ref target="https://digits.ut.ee/">DigiTS Research Group</ref>. Features Estonian plays from the beginning of Estonian drama in 1870 to the first half of the 20th century. For a corpus description and full credits, please see the <ref target="https://github.com/dracor-org/estdracor">README on GitHub</ref>.
+          Edited by Ove Üllar Viesemann and Botond Szemes from the
+          <ref target="https://digits.ut.ee/">DigiTS Research Group</ref>.
+          Features Estonian plays from the beginning of Estonian drama in 1870
+          to the first half of the 20th century. For a corpus description and
+          full credits, please see the
+          <ref target="https://github.com/dracor-org/estdracor">README on
+          GitHub</ref>.
         </p>
       </projectDesc>
     </encodingDesc>
     <revisionDesc>
+      <change when="2026-11-30" status="published"/>
       <change when="2026-01-30" status="draft"/>
       <change when="2026-01-16" status="proposed"/>
     </revisionDesc>
   </teiHeader>
-</teiCorpus>
+</dracorCorpus>
