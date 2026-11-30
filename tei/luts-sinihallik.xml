@@ -56,31 +56,31 @@
             <particDesc>
                 <listPerson>
                     <person xml:id="maeeelanik-1" sex="MALE">
-                        <persName>I. mäeelanik</persName>
+                        <name>I. mäeelanik</name>
                     </person>
                     <person xml:id="sinihallik" sex="FEMALE">
                         <persName>Sinihallik</persName>
                     </person>
                     <personGrp xml:id="maeeelanikud" sex="UNKNOWN">
-                        <persName>Mäeelanikud</persName>
+                        <name>Mäeelanikud</name>
                     </personGrp>
                     <personGrp xml:id="mehed" sex="MALE">
-                        <persName>Mehed</persName>
+                        <name>Mehed</name>
                     </personGrp>
                     <person xml:id="vanem" sex="MALE">
-                        <persName>Vanem</persName>
+                        <name>Vanem</name>
                     </person>
                     <person xml:id="noorem-poeg" sex="MALE">
-                        <persName>Noorem poeg</persName>
+                        <name>Noorem poeg</name>
                     </person>
                     <person xml:id="maeeelanik-2" sex="UNKNOWN">
-                        <persName>II. mäeelanik</persName>
+                        <name>II. mäeelanik</name>
                     </person>
                     <person xml:id="vanem-poeg" sex="MALE">
-                        <persName>Vanem poeg</persName>
+                        <name>Vanem poeg</name>
                     </person>
                     <personGrp xml:id="lapsed" sex="UNKNOWN">
-                        <persName>Lapsed</persName>
+                        <name>Lapsed</name>
                     </personGrp>
                     <listRelation>
                         <relation name="parent_of" active="#vanem" passive="#vanem-poeg #noorem-poeg"/>
@@ -92,6 +92,7 @@
         <revisionDesc>
             <listChange>
                 <change when="2026-11-21">Convert txt to TEI</change>
+                <change when="2026-11-30">Fix inconsistencies</change>
             </listChange>
         </revisionDesc>
     </teiHeader>

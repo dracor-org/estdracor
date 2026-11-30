@@ -73,7 +73,7 @@
                         <name>Mõttetark</name>
                     </person>
                     <personGrp xml:id="auvahid" sex="MALE">
-                        <persName>Auvahid</persName>
+                        <name>Auvahid</name>
                     </personGrp>
                     <person xml:id="paerapapp" sex="MALE">
                         <name>Pärapapp</name>
@@ -97,13 +97,13 @@
                         <name>Vöörmünder</name>
                     </person>
                     <person xml:id="joodik" sex="MALE">
-                        <persName>Joodik</persName>
+                        <name>Joodik</name>
                     </person>
                     <person xml:id="piklik-eit" sex="FEMALE">
                         <name>Piklik eit</name>
                     </person>
                     <personGrp xml:id="merineitsid" sex="FEMALE">
-                        <persName>Merineitsid</persName>
+                        <name>Merineitsid</name>
                     </personGrp>
                     <person xml:id="sarvik" sex="MALE">
                         <persName>Sarvik</persName>
@@ -199,7 +199,7 @@
                         <name>Esipapp</name>
                     </person>
                     <person xml:id="oeoekoll" sex="UNKNOWN">
-                        <persName>Öökoll</persName>
+                        <name>Öökoll</name>
                     </person>
                     <person xml:id="oleander" sex="MALE">
                         <persName>Oleander</persName>
@@ -223,6 +223,7 @@
             <listChange>
                 <change when="2026-09-02">Add genre and update formatting</change>
                 <change when="2026-11-25">Fix mistakes in cleaned OCR</change>
+                <change when="2026-11-30">Fix inconsistencies</change>
             </listChange>
         </revisionDesc>
     </teiHeader>

@@ -122,6 +122,7 @@
             <listChange>
                 <change when="2026-09-02">Update formatting</change>
                 <change when="2026-11-22">Correct punctuation location</change>
+                <change when="2026-11-30">Fix inconsistencies</change>
             </listChange>
         </revisionDesc>
     </teiHeader>
@@ -300,14 +301,17 @@
                 </div>
                 <div type="scene">
                     <head>Teine etendus.</head>
-                    <stage>Õhk, (üksi).
-                        Nõnda see meieaegne noorsugu on, ajab aina edewust taga; edewust, wedelat elu ja lõbu! Sa heldene aeg, kui mina õppisin ja olin, kus oli siis lõbu, kus oliwad maniskad, lipsud, gammassid ja galossid! Nüüd juba tõmbawad wee-saabastele galossid otsa! Kas nad sellepärast paremad on? Wõta näpust. Wõi õnnelikumad? Wale! Tõistre-Tooma tütrel käinud hiljuti kosilane, ise talu peremees, aga kolm särki üksteise üle seljas: öösärk, willane särk ja triiksärk; kaks paari saapaid jalas. Toomas näidanud teisele läwe ja ütelnud: ei sinu pisike talu-kong anna sulle kolme särki wälja. Ujuuh! Jäta pagan kolm särki ometi linna untsakatele, kes kasukat ei jõua selga saada. —
-                        Küll aga siin neid kosilasi ka käib, iga õhtu, iga päew — kõik aiateibad juba wäimeeste täkkudest walgeks jüratud. Kehw peremees saaks sellega oma kesapõllukese ärawäetada, mis wäimeeste hobused siia sõnnikut kokku kannawad. — Wiks tüdruk see Manni ju ka on, sirge kui osi, ilns kui ubin ja oma tuhat wõi paar paneb wana Toomas tõesti temale põlle pääle. Paarist tuhandast on ilm nüüd küll juba kuus ja kaheksa teinud, sellep need maailma kehwad siia kõik kokku jooksewad. Ja, ja! (Õhkab.)
-                        Ja mina käratsen Hansuga, aga ise istun käed süles! Ega see Hans nii laita poiss ei olegi, küll ma temast tubli mehe wälja teen. Nooruse wallatus! Ja wõi ta kerge on, päew otsa laua juures istuda ja sorkida!
-                        Ja jah, Manni ja paartuhat!
-                        Kuripatt, miks see nüüd ilmas nõnda peab olema, et inimene sündides ise omale isa ja ema walida ei wõi! Tont, kui see waba oleks olnud, mina oleksin omale ka mõne rikka abjaka isaks wälja walinud, kes (näitab kätega) kaks pöialt wöö wahel, wöö üle paksu keha alla wajutatud, rahulise meelega, külmalt päält waatab, mis ilm teeb. Siis oleksin nüüd ka täkkhobuse aiste wahele pista ja Tõistre-Tooma tütrele kosja tulla wõinud! Oh Manni kui teaks sa, mu süda tuksub ta, (wõtab wiiuli ja surub kaisutades käega wastu rinda) ja mõistaks armasta — kust rättsepp saab! (Jäeb mõtetesse. Korraga kargab üles, wõtab wiiuli ja hakkab lustilist lehepilli lugu mängima).</stage>
-                    <pb n="8"/>
+                    <sp who="#ohk">
+                        <speaker>Õhk, </speaker>
+                        <stage>(üksi).</stage>
+                        <p>Nõnda see meieaegne noorsugu on, ajab aina edewust taga; edewust, wedelat elu ja lõbu! Sa heldene aeg, kui mina õppisin ja olin, kus oli siis lõbu, kus oliwad maniskad, lipsud, gammassid ja galossid! Nüüd juba tõmbawad wee-saabastele galossid otsa! Kas nad sellepärast paremad on? Wõta näpust. Wõi õnnelikumad? Wale! Tõistre-Tooma tütrel käinud hiljuti kosilane, ise talu peremees, aga kolm särki üksteise üle seljas: öösärk, willane särk ja triiksärk; kaks paari saapaid jalas. Toomas näidanud teisele läwe ja ütelnud: ei sinu pisike talu-kong anna sulle kolme särki wälja. Ujuuh! Jäta pagan kolm särki ometi linna untsakatele, kes kasukat ei jõua selga saada. —</p>
+                        <p>Küll aga siin neid kosilasi ka käib, iga õhtu, iga päew — kõik aiateibad juba wäimeeste täkkudest walgeks jüratud. Kehw peremees saaks sellega oma kesapõllukese ärawäetada, mis wäimeeste hobused siia sõnnikut kokku kannawad. — Wiks tüdruk see Manni ju ka on, sirge kui osi, ilns kui ubin ja oma tuhat wõi paar paneb wana Toomas tõesti temale põlle pääle. Paarist tuhandast on ilm nüüd küll juba kuus ja kaheksa teinud, sellep need maailma kehwad siia kõik kokku jooksewad. Ja, ja! <stage>(Õhkab.)</stage></p>
+                        <p>Ja mina käratsen Hansuga, aga ise istun käed süles! Ega see Hans nii laita poiss ei olegi, küll ma temast tubli mehe wälja teen. Nooruse wallatus! Ja wõi ta kerge on, päew otsa laua juures istuda ja sorkida!</p>
+                        <p>Ja jah, Manni ja paartuhat!</p>
+                        <p>Kuripatt, miks see nüüd ilmas nõnda peab olema, et inimene sündides ise omale isa ja ema walida ei wõi! Tont, kui see waba oleks olnud, mina oleksin omale ka mõne rikka abjaka isaks wälja walinud, kes <stage>(näitab kätega)</stage> kaks pöialt wöö wahel, wöö üle paksu keha alla wajutatud, rahulise meelega, külmalt päält waatab, mis ilm teeb. Siis oleksin nüüd ka täkkhobuse aiste wahele pista ja Tõistre-Tooma tütrele kosja tulla wõinud! Oh Manni kui teaks sa, mu süda tuksub ta, <stage>(wõtab wiiuli ja surub kaisutades käega wastu rinda)</stage> ja mõistaks armasta — kust rättsepp saab! <stage>(Jäeb mõtetesse. Korraga kargab üles, wõtab wiiuli ja hakkab lustilist lehepilli lugu mängima).</stage></p>
+                    </sp>
                 </div>
+                <pb n="8"/>
                 <div type="scene">
                     <head>Kolmas etendus.</head>
                     <stage>Õhk ja Mari, pärast Hans.</stage>

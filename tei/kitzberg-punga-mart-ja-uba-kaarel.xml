@@ -108,6 +108,7 @@
                 <change when="2026-09-21">Convert txt to TEI</change>
                 <change when="2026-11-22">Correct punctuation location</change>
                 <change when="2026-11-25">Fix mistakes in cleaned OCR</change>
+                <change when="2026-11-30">Fix inconsistencies</change>
             </listChange>
         </revisionDesc>
     </teiHeader>
@@ -2896,7 +2897,7 @@
                         <stage>(teisest toast:)</stage>
                         <p>Siin jah, peremees.</p>
                     </sp>
-                    <sp who="#aadu">
+                    <sp who="#mart">
                         <speaker>Mart:</speaker>
                         <p>Kas sa oled Hansuga konni mänginud, raha peale konni mänginud?</p>
                     </sp>

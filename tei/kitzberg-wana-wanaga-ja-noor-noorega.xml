@@ -79,7 +79,7 @@
                     <listRelation>
                         <relation name="related_with" active="#kaarel" passive="#saare-onu"/>
                         <relation name="parent_of" active="#perenaine" passive="#anna"/>
-                        <relation name="associated_with" active="#maret" passive="perenaine"/>
+                        <relation name="associated_with" active="#maret" passive="#perenaine"/>
                         <relation name="associated_with" active="#tonis" passive="#saare-onu"/>
                     </listRelation>
                 </listPerson>
@@ -96,6 +96,7 @@
                 <change when="2026-09-27">Convert txt to TEI</change>
                 <change when="2026-11-22">Correct punctuation location</change>
                 <change when="2026-11-25">Fix mistakes in cleaned OCR</change>
+                <change when="2026-11-30">Fix inconsistencies</change>
             </listChange>
         </revisionDesc>
     </teiHeader>

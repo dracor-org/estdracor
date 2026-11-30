@@ -81,13 +81,13 @@
                         <persName>Karl Fabian Chlopitzky</persName>
                     </person>
                     <person xml:id="poiss-2" sex="MALE">
-                        <persName>II poiss</persName>
+                        <name>II poiss</name>
                     </person>
                     <personGrp xml:id="neiud" sex="FEMALE">
-                        <persName>Neiud</persName>
+                        <name>Neiud</name>
                     </personGrp>
                     <person xml:id="toeoemees-2" sex="MALE">
-                        <persName>II töömees</persName>
+                        <name>II töömees</name>
                     </person>
                     <person xml:id="proua" sex="FEMALE">
                         <persName>Helene Agneta Chlopitzky</persName>
@@ -99,13 +99,13 @@
                         <persName>Mangu-Elts</persName>
                     </person>
                     <person xml:id="poiss-1" sex="MALE">
-                        <persName>I poiss</persName>
+                        <name>I poiss</name>
                     </person>
                     <person xml:id="neiu" sex="FEMALE">
-                        <persName>Üks neiu</persName>
+                        <name>Üks neiu</name>
                     </person>
                     <person xml:id="aednik" sex="MALE">
-                        <persName>Aednik</persName>
+                        <name>Aednik</name>
                     </person>
                     <person xml:id="vaida-jaan" sex="MALE">
                         <persName>Vaida-Jaan</persName>
@@ -132,7 +132,7 @@
                         <relation name="parent_of" active="#vaida-jaan #made" passive="#ants"/>
                         <relation name="spouses" mutual="#vaida-jaan #made"/>
                         <relation name="siblings" mutual="#proua #fabian"/>
-                        <relation name="associated_with" active="#kaehlmann #tiedemann #jantka #aednik #poiss-1 #poiss2" passive="#proua"/>
+                        <relation name="associated_with" active="#kaehlmann #tiedemann #jantka #aednik #poiss-1 #poiss-2" passive="#proua"/>
                         <relation name="parent_of" active="#elts" passive="#maie"/>
                         <relation name="parent_of" active="#proua" passive="#valentin"/>
                     </listRelation>
@@ -149,6 +149,7 @@
             <listChange>
                 <change when="2026-11-21">Convert txt to TEI</change>
                 <change when="2026-11-22">Correct genre</change>
+                <change when="2026-11-30">Fix inconsistencies</change>
             </listChange>
         </revisionDesc>
     </teiHeader>

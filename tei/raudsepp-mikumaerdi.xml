@@ -96,7 +96,7 @@
                         <persName>Emsi</persName>
                     </person>
                     <listRelation>
-                        <relation name="parent_of" active="#jaak #mari" passive="#maret #enn"/>
+                        <relation name="parent_of" active="#jaak" passive="#maret #enn"/>
                         <relation name="siblings" mutual="#enn #maret"/>
                         <relation name="spouses" mutual="#elts #jueri"/>
                         <relation name="lover_of" active="#maie" passive="#ants"/>
@@ -116,6 +116,7 @@
             <listChange>
                 <change when="2026-09-02">Add genre and update formatting</change>
                 <change when="2026-11-25">Fix mistakes in cleaned OCR</change>
+                <change when="2026-11-30">Fix inconsistencies</change>
             </listChange>
         </revisionDesc>
     </teiHeader>
