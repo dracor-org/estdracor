@@ -175,6 +175,7 @@
                 <change when="2026-09-02">Add genre and update formatting</change>
                 <change when="2026-11-22">Correct genre</change>
                 <change when="2026-11-30">Fix inconsistencies</change>
+                <change when="2026-11-30">Fix errors in OCR cleaning</change>
             </listChange>
         </revisionDesc>
     </teiHeader>
@@ -263,7 +264,7 @@
                     <sp who="#anu">
                         <speaker>Anu</speaker>
                         <stage>(wanapoolne inimene, natuke kirjudes kirikuriietes, waatab, paneb jalatsimed käest ja hakkab hääs tujus pragama):</stage>
-                        <p> Tea, mis ta nüüd peaks jändama! Kas Räätsa talus mitte enam teenijaid pple, kui perenaine ise pühapäewa hommikul muru pühib! <stage>(Tahab luuda Leena käest ära wõtta, see ei anna).</stage> Mina ikka kaapisin eila õhtu üle ka, aga ju teie ikka mõne puru leidsite! Ega teie tahtmise järele ei saa.
+                        <p> Tea, mis ta nüüd peaks jändama! Kas Räätsa talus mitte enam teenijaid pole, kui perenaine ise pühapäewa hommikul muru pühib! <stage>(Tahab luuda Leena käest ära wõtta, see ei anna).</stage> Mina ikka kaapisin eila õhtu üle ka, aga ju teie ikka mõne puru leidsite! Ega teie tahtmise järele ei saa.
                         </p>
                     </sp>
                     <sp who="#leena">
@@ -703,7 +704,7 @@
                         </p>
                     </sp>
                     <sp who="#maert">
-                        <speaker>Noor-märt</speaker>
+                        <speaker>Noor-Märt</speaker>
                         <stage> (jahedamalt, pistab ärapõlatud käe püksitaskusse):</stage>
                         <p> Ei midagi iseäralist. Niisamuti. Ei ole tükk aega enam kokku saanud...
                         </p>
@@ -1019,7 +1020,7 @@
                     <sp who="#miili">
                         <speaker>Miili</speaker>
                         <stage> (läikiwail silmil):</stage>
-                        <p> Jah, Leeni, nüüd mul on jälle! Ja kas sa tead, missugune! Ilus, elaw, <pb n="21"/>uhke, niisugune kelle järele kõikide tüdrukute silmad käiwad..! Ja kuidas ta mind armastab! Ah Leeni, ma olen nii Õnnelik, <stage>(kaisutab Leenit ja keerleb temaga ringi)</stage> nii rõõmus ja... ah, ma ei mõista ütelda, kuidas!
+                        <p> Jah, Leeni, nüüd mul on jälle! Ja kas sa tead, missugune! Ilus, elaw, <pb n="21"/>uhke, niisugune kelle järele kõikide tüdrukute silmad käiwad..! Ja kuidas ta mind armastab! Ah Leeni, ma olen nii õnnelik, <stage>(kaisutab Leenit ja keerleb temaga ringi)</stage> nii rõõmus ja... ah, ma ei mõista ütelda, kuidas!
                         </p>
                     </sp>
                     <sp who="#leena">
@@ -1028,7 +1029,7 @@
                         </p>
                     </sp>
                     <sp who="#miili">
-                        <speaker>Mii1i:</speaker>
+                        <speaker>Miili:</speaker>
                         <p> Muidugi tunned! Aga pea suu, Leeni, kuuled! Mitte elawale kui hingele...
                         </p>
                     </sp>
@@ -1747,7 +1748,7 @@
                     <sp who="#mogri-maert">
                         <speaker>Wana-Märt</speaker>
                         <stage> (tõstab käe üles lööma):</stage>
-                        <p> Waata kui ma lasen sulle! Mis poisikese juttu sa mulle ajad ja seda ette rehkendad, mis ei oie? Rehkenda mulle seda ette, mis on, ja mitte tuult!
+                        <p> Waata kui ma lasen sulle! Mis poisikese juttu sa mulle ajad ja seda ette rehkendad, mis ei ole? Rehkenda mulle seda ette, mis on, ja mitte tuult!
                         </p>
                     </sp>
                     <sp who="#maert">
@@ -1758,12 +1759,12 @@
                     </sp>
                     <sp who="#mogri-maert">
                         <speaker>Wana-Märt:</speaker>
-                        <p> Mitte oma raha. Mitte oma raha, see on see wahe. Kehmwdel on — pane tähele, mis ma ütlen: kehwadel on igalpool oma Jumal kummardada, kirikus ja kõrtsis!
+                        <p> Mitte oma raha. Mitte oma raha, see on see wahe. Kehwadel on — pane tähele, mis ma ütlen: kehwadel on igalpool oma Jumal kummardada, kirikus ja kõrtsis!
                         </p>
                     </sp>
                     <sp who="#maert">
                         <speaker>Noor-Märt:</speaker>
-                        <p> Olgu, aga — mina olin hukkaläinud inimene walmis, parandamata! — Sääl sai — kuule mind nüüd, isa! — Sääl sai Leeni maia. Lahke oli ta igaühe wastu, töö lendas tal käes, terwe talu inimesed kiskus ta enesega kaasa, — minule.. waatas ta ainult kurwalt otsa, kui ma joobnult koju tulin ja — kurat majas lahti oli. Aga walitsus majas libises nägemata minu käte wahelt ära, libises Leena kätte, pere tundis ja teadis ainult weel Leena käskusid ja kõik sai majas uueks. Kui ma siis jälle korra, mitte enam joobnult, waid targalt koju tulin, — ah!... Oma silmadega, ilma üheainsa sõnata on ta minust inimese teinud, isa! — Ja see ei ole sinu meelest midagi wäärt? — Meil on nüüd sinule rent makstud, meil on leib, meil on kord majas, meil on <pb n="36"/>töö tehtud, meil on ka õnn majas, see kõik on Leeni kaaswara ja enam kui tuhat rubla aastas wäärt! <stage>(Südamlikult):</stage> Isa, mina armastan Leenit!
+                        <p> Olgu, aga — mina olin hukkaläinud inimene walmis, parandamata! — Sääl sai — kuule mind nüüd, isa! — Sääl sai Leeni maia. Lahke oli ta igaühe wastu, töö lendas tal käes, terwe talu inimesed kiskus ta enesega kaasa, — minule.. waatas ta ainult kurwalt otsa, kui ma joobnult koju tulin ja — kurat majas lahti oli. Aga walitsus majas libises nägemata minu käte wahelt ära, libises Leena kätte, pere tundis ja teadis ainult weel Leena käskusid ja kõik sai majas uueks. Kui ma siis jälle korra, mitte enam joobnult, waid targalt koju tulin, — ah!... Oma silmadega, ilma üheainsa sõnata on ta minust inimese teinud, isa! — Ja see ei ole sinu meelest midagi wäärt? — Meil on nüüd sinule rent makstud, meil on leib, meil on kord majas, meil on <pb n="36"/>töö tehtud, meil on ka õnn majas, see kõik on — Leeni kaaswara ja enam kui tuhat rubla aastas wäärt! <stage>(Südamlikult):</stage> Isa, mina armastan Leenit!
                         </p>
                     </sp>
                     <sp who="#mogri-maert">
@@ -1775,7 +1776,7 @@
                     <sp who="#maert">
                         <speaker>Noor-Märt</speaker>
                         <stage> (rusikasse pigistatud kätega):</stage>
-                        <p> Ah, isa, sa oled halastamata! Sinu südame pihta koputada, on nagu külma kiwi wastu põrgata! Aga — <stage>(tõuswa isemeelsusega)</stage> mina olen nõndasama kõwa, tead isa, nõndasama isemeelne kui sina — ma olen ju sinu poeg, sinu oma liha ja weri! Mis sest siis peab saama? Mina ei jäta Leenit ja kui ma temaga ka mõisa moonakaks peaksin hakkama! Ja sina — sina muidugi järele ei anna! Siis — on lahkuminek meie mahel käes, minul ei ole isa ja sinul poega! Arwad sa, et sa siis õnnelikum oled, isa! Ma ei usu mitte!
+                        <p> Ah, isa, sa oled halastamata! Sinu südame pihta koputada, on nagu külma kiwi wastu põrgata! Aga — <stage>(tõuswa isemeelsusega)</stage> mina olen nõndasama kõwa, tead isa, nõndasama isemeelne kui sina — ma olen ju sinu poeg, sinu oma liha ja weri! Mis sest siis peab saama? Mina ei jäta Leenit ja kui ma temaga ka mõisa moonakaks peaksin hakkama! Ja sina — sina muidugi järele ei anna! Siis — on lahkuminek meie wahel käes. Minul ei ole isa ja sinul poega! Arwad sa, et sa siis õnnelikum oled, isa! Ma ei usu mitte!
                         </p>
                     </sp>
                     <sp who="#mogri-maert">
@@ -2151,7 +2152,7 @@
                         <sp who="#mogri-maert">
                             <speaker>Wana-Märt</speaker>
                             <stage> (enne weel, kui perenaene terwist wastu wõtta saab):</stage>
-                            <p> Hakka siis ütlema, kust sa tuled ja mis sa tahad ja kuidas sul tööpäewal aega ümherhulkuda on?
+                            <p> Hakka siis ütlema, kust sa tuled ja mis sa tahad ja kuidas sul tööpäewal aega ümberhulkuda on?
                             </p>
                         </sp>
                         <pb n="45"/>
@@ -2589,7 +2590,7 @@
                         <sp who="#mogri-maert">
                             <speaker>Wana-Märt</speaker>
                             <stage> (urisedes):</stage>
-                            <p> Ei ole minul ilmupalumata külalisi waja! <stage>(Raha lauale lugedes Marjapuule):</stage> Siis wiiskümmend rubla?
+                            <p> Ei ole minul ilmapalumata külalisi waja! <stage>(Raha lauale lugedes Marjapuule):</stage> Siis wiiskümmend rubla?
                             </p>
                         </sp>
                         <stage>Marjapuu (astub lähemale).</stage>
@@ -3505,7 +3506,7 @@
             <pb n="71"/>
             <div type="act">
                 <head>Neljas waatus.</head>
-                <stage>Aasta hiljem. Mogri-Märdi uues elumajas. Walged, tahutud palkidest seinad, alles krohwimata. Kõigest on näha, et hoone alles praegu walmis on saanud ja sääl sees weel ei elata. Pahemat kätt seinas aknad. Tagaseinas, esite kahepoolega klaasuks, pärani lahti, wiib aeda rõdu pääle, ja edasi — pahemale poole klaas uks, mis teise tuppa wiib. Paremat kätt seinas ahi, suu sisse poole. Toas ei ole weel majariistu.</stage>
+                <stage>Aasta hiljem. Mogri-Märdi uues elumajas. Walged, tahutud palkidest seinad, alles krohwimata. Kõigest on näha, et hoone alles praegu walmis on saanud ja sääl sees weel ei elata. Pahemat kätt seinas aknad. Tagaseinas, esite kahepoolega klaas-uks, pärani lahti, wiib aeda rõdu pääle, ja edasi — pahemale poole klaas uks, mis teise tuppa wiib. Paremat kätt seinas ahi, suu sisse poole. Toas ei ole weel majariistu.</stage>
                 <div type="scene">
                     <head>1.</head>
                     <stage>Kui eesriie üles läheb, seisab Wana-Märt keset tuba. Neli-wiis töömeest ja nende juhataja Marjapuu tõstawad ja nihutawad rasket raud rahakappi, mille nad praegu nähtawasti tuppa toonud, põrandat mööda edasi.</stage>
@@ -4608,7 +4609,7 @@
                     </sp>
                     <sp who="#marjapuu">
                         <speaker>Marjapuu:</speaker>
-                        <p> Ei tule Noor-märt enam tagasi! Issand olgu tema hingele armuline!
+                        <p> Ei tule Noor-Märt enam tagasi! Issand olgu tema hingele armuline!
                         </p>
                     </sp>
                     <sp who="#toeoemehed">
@@ -4754,7 +4755,7 @@
                     <sp who="#mogri-maert">
                         <speaker>Wana-Märt</speaker>
                         <stage> (Marjapuule järele waadates):</stage>
-                        <p> Marjapuu? Marjapuu?.. Ma tean! Kuidas ta's nüüd — lolliks on jäänud? Minul lapsi? Ja siin?.. <stage>(Astub wärawa poole ja waatab surnuaiale).</stage> Tühi jutt! <stage>(Kahetsedes):</stage> Ja oli tark mees! <stage>(Liimukesele):</stage> Ma ütlesin ju, sa ei pea sinna poole tikkuma, nüüd ei jõua <pb n="94"/>sa enam edasi ja hakkad surema! No mis mees sina ka oled, mitte midagi hoopi ei jõua sa kanda, kohe hing minekul! Oota ma wiin su, kus sul parem! <stage>(Wõtab liimukese peo poole).</stage> Näe, missugune sa waenekene oled!
+                        <p> Marjapuu? Marjapuu?.. Ma tean! Kuidas ta's nüüd — lolliks on jäänud? Minul lapsi? Ja siin?.. <stage>(Astub wärawa poole ja waatab surnuaiale).</stage> Tühi jutt! <stage>(Kahetsedes):</stage> Ja oli tark mees! <stage>(Liimukesele):</stage> Ma ütlesin ju, sa ei pea sinna poole tikkuma, nüüd ei jõua <pb n="94"/>sa enam edasi ja hakkad surema! No mis mees sina ka oled, mitte midagi hoopi ei jõua sa kanda, kohe hing minekul! Oota ma wiin su, kus sul parem! <stage>(Wõtab liimukese peo pääle).</stage> Näe, missugune sa waenekene oled!
                         </p>
                     </sp>
                     <stage>(Kaks wana naist lähewad mööda).</stage>

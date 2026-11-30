@@ -123,6 +123,7 @@
                 <change when="2026-09-02">Update formatting</change>
                 <change when="2026-11-22">Correct punctuation location</change>
                 <change when="2026-11-30">Fix inconsistencies</change>
+                <change when="2026-11-30">Fix errors in OCR cleaning</change>
             </listChange>
         </revisionDesc>
     </teiHeader>
@@ -156,7 +157,7 @@
                     </castItem>
                     <castItem>
                         <role>Hans, </role>
-                        <roleDesc>tema õpilane, (16 aastane wallatu poiss).</roleDesc>
+                        <roleDesc>tema õpilane, (16 aastane wallatu poiss),</roleDesc>
                     </castItem>
                     <castItem>
                         <role>Tõistre-Toomas, </role>
@@ -203,7 +204,7 @@
                     </castItem>
                     <castItem>
                         <role>Johan Joowikas, </role>
-                        <roleDesc>poeg, (joodik, pudrutab, kui sagaks sõnu).</roleDesc>
+                        <roleDesc>poeg, (joodik, pudrutab, kui sagaks sõnu),</roleDesc>
                     </castItem>
                     <castItem>
                         <role>Seitse rättseppa, </role>
@@ -234,7 +235,7 @@
             <set>
                 <head>Mängukoht.</head>
                 <p>I. järk, Tõistre-Tooma talus,</p>
-                <p>II., III. ja IV. järk, mõni nädal hiljem Weski-mäe talus,</p>
+                <p>II., III. ja IV. järk, mõni nädal hiljem Weskimäe talus,</p>
                 <p>V. järk, kolm kuud hiljem, säälsamas.</p>
                 <p>Lõpupilt pulmamajas (wõib ka ärajääda).</p>
             </set>
@@ -352,7 +353,7 @@
                     <pb n="9"/>
                     <sp who="#ohk">
                         <speaker>Õhk.</speaker>
-                        <p>Teie ei taha ütelda! Aga mulle ei ole see sugugi walus. Tean juba, et rättseppa kerglaseks inimeseks loetakse. Noh, enamasti annawad nad ta seks ise asja. Aga, wõi mina siis selle juures süüdlane olen!</p>
+                        <p>Teie ei taha ütelda! Aga mulle ei ole see sugugi walus. Tean juba, et rättseppa kerglaseks inimeseks loetakse. Noh, enamasti annawad nad ka seks ise asja. Aga, wõi mina siis selle juures süüdlane olen!</p>
                     </sp>
                     <stage>(Hans teeb järgesti tagaselja wigurid.)</stage>
                     <sp who="#mari">
@@ -1779,7 +1780,7 @@
                     </sp>
                     <sp who="#henn">
                         <speaker>Henn.</speaker>
-                        <p>Kus ta pääseb! Aga ime küll, kuidas see jutt juba laiali on, just kui kulutuli on ta jouksnud. Ega nüüd muud juttu enam kuskil pool ei kuule, kui sinu wõidust. Minu sõprust otsitakse ka juba. Paar hääd peremeest on minuga juba nõnda ääri-weeri mööda juttu teinud, kas sinu käest ei peaks raha laenata saama?</p>
+                        <p>Kus ta pääseb! Aga ime küll, kuidas see jutt juba laiali on, just kui kulutuli on ta jooksnud. Ega nüüd muud juttu enam kuskil pool ei kuule, kui sinu wõidust. Minu sõprust otsitakse ka juba. Paar hääd peremeest on minuga juba nõnda ääri-weeri mööda juttu teinud, kas sinu käest ei peaks raha laenata saama?</p>
                     </sp>
                     <sp who="#ohk">
                         <speaker>Õhk.</speaker>
@@ -2065,7 +2066,7 @@
                     </sp>
                     <sp who="#perenaene">
                         <speaker>Perenaene.</speaker>
-                        <p>Oi heldeke, wõi sada rubla minu lastele! Tiina, läheme nüüd süüa tegema; waatame, mis me selle hää meele pääle katte saame! <stage>(Tiinaga koos ära.)</stage></p>
+                        <p>Oi heldeke, wõi sada rubla minu lastele! Tiina, läheme nüüd süüa tegema; waatame, mis me selle hää meele pääle kätte saame! <stage>(Tiinaga koos ära.)</stage></p>
                     </sp>
                     <pb n="53"/>
                 </div>
@@ -2098,7 +2099,7 @@
                         <p>Pole wiga, küll me' nõuu leiame. Esiotsa ei tea seda ju weel keegi.</p>
                     </sp>
                     <sp who="#hans">
-                        <speaker>Hans</speaker>
+                        <speaker>Hans.</speaker>
                         <p>Meister! Pugege rehe ahju, see on kõige kindlam koht. Jätke jalad wälja, keegi ei pääse kallale.</p>
                     </sp>
                     <sp who="#ohk">
@@ -2213,7 +2214,7 @@
                         <p>Kellel on, sellele peab antama, aga kellel ep ole, nagu neilsinatsil teistel rättseppadel, nende käest peab, see mis neil on, ära wõetama. Häda teile, teie jakimeistrid, wallawalitsus tuleb teie pääle kui paine öösel ja wõtab pääraha wõla ette ära teie gummikraed ja uuriketid, ja neid ei pea teps teie juures leitama. <stage>(Rahwas naerab.)</stage></p>
                         <p>Teid kõik, kes teie mitte rättsepad ei ole, teid palun mina ligi astuda ja tõstame selle tooliga isand Õhk üles, täheks, et tema tänase päewaga rättseppade sumptist on wälja astunud ja erainimeste kilda üles wõetud...</p>
                     </sp>
-                    <stage>(Kisa ja kära. Õhk tõstetakse huraa hüüdmisel lae alla üles. See peab aga kõik ruttu minema, et igawaks ei läheks.)</stage>
+                    <stage>(Kisa ja kära. Õhk tõstetakse huraa hüüdmisel lae alla üles See peab aga kõik ruttu minema, et igawaks ei läheks.)</stage>
                     <sp who="#warik">
                         <speaker>Warik</speaker>
                         <stage>(toob jahu-nõuu nurgast ette laua pääle.)</stage>
@@ -2323,7 +2324,7 @@
                         <p>Jää aga, wana wennas ja handwärk, omale maale ja toida ennast auuga. Minu käest ei saa sa krossigi. — Ega see kolmas kiri ka parem ei ole. <stage>(Loeb.)</stage></p>
                         <p>"Auustatud suguwend! Häda ajab härja kaewu. Mis mina teid palun, kui see täide läheb, oleks see küll üks ootamata ime, aga imetegusid sünnib maa pääl iga päew. Ma palun alandlikult, laenake mulle nelikümmend rubla õmbluse masina ostmiseks. Jumal saab teid hääteo eest õnnistama ja aegapidi tahan ma teile laenu tänuga ära tasuda.</p>
                         <p>Minu wana isa oli eluaegne mõisa aidamees. Kui palaw kuiwatamise rehi ja külm ait temale lõpuks jooksja haiguse liikmete sisse tõiwad, lasti ta lahti. Nüüd meie elame ablaagris. Mis meil oli, on isa põetamise pääle ära kulunud. Isa käis küll ka herra juures abi palumas, aga sääl öeldi, seda ei olla weel keegi kuulnud, et eluaegne aidamees ei olla ennast rikkaks warastada oskanud. Ometi on see nõnda ja meil ei ole muud, kui mis mina kümne küünega teenin ja isa ei saa weel ikka toast wälja. Kui mul masin oleks, küllap ma siis kergesti enesele ja isale jõuaksin päätoidust muretseda, aga — kust wõtame masina!</p>
-                        <p>Laenake mulle see raha. Kaks inimest saatsiwad teie eest alati Jumalat paluma.</p>
+                        <p>Laenake mulle see raha. Kaks inimest saaksiwad teie eest alati Jumalat paluma.</p>
                         <p>Tiiu Ellerhein."</p>
                         <p>Sa sitikas, päris südame teeb haledaks sees! Raske on küll uskuda, et wanal aidamehel midagi ei ole, aga — õige wõib see olla ka. Masina pead sa saama, sa wäikene wint, kui ma järele kuulan ja õige on, mis sa laulad. Et ma pärast ei kahetse, panen kohe raha ümbriku sisse ja kirjutan aadressi pääle. <stage>(Teeb seda.)</stage></p>
                     </sp>
@@ -2830,7 +2831,7 @@
                     <head>Esimene etendus.</head>
                     <stage>Õhk (üksi.)</stage>
                     <sp who="#ohk">
-                        <p>Sääl ta nüüd on! Wana Eesti laulik ütleb ikka õieti: "Sakste woodis on ka kirbud, mis ei lase magada." Mina himustasin rikas olla. Kas ma olen õnnelikum kui enne? Wale! Enne mina käisin talust talusse, laulsin ja lõin pilli, mure oli tundmata. Ja nüüd? — Söök ega jook ei lähe sisse. Unest ära räägigi. Rahwas tõukab hullu juttu, õemehe linakauplemise sehwt minna halwasti, wõib olla, jääwad minu kakstuhat rubla sinna! Ja ma ise? Talu ou küll ostetud ja raha maksetud, — aga Jüripäewakene jõuab juba kätte, täna juba lihawõtte pühade laupäew ja — mul ei ole weel hobust ega atra, ei teenert ega tüdrukut. Kuidas ma selle asjaga toime saan wõi olen. Kui wahest wana Tõistre-Toomas wõi mõni muu mulle appi ei tule, mina ise küll ei oska hulluks ega targaks, mis kõige päält ette wõtta wõi jätta!</p>
+                        <p>Sääl ta nüüd on! Wana Eesti laulik ütleb ikka õieti: "Sakste woodis on ka kirbud, mis ei lase magada." Mina himustasin rikas olla. Kas ma olen õnnelikum kui enne? Wale! Enne mina käisin talust talusse, laulsin ja lõin pilli, mure oli tundmata. Ja nüüd? — Söök ega jook ei lähe sisse. Unest ära räägigi. Rahwas tõukab hullu juttu, õemehe linakauplemise sehwt minna halwasti, wõib olla, jääwad minu kakstuhat rubla sinna! Ja ma ise? Talu on küll ostetud ja raha maksetud, — aga Jüripäewakene jõuab juba kätte, täna juba lihawõtte pühade laupäew ja — mul ei ole weel hobust ega atra, ei teenert ega tüdrukut. Kuidas ma selle asjaga toime saan wõi olen. Kui wahest wana Tõistre-Toomas wõi mõni muu mulle appi ei tule, mina ise küll ei oska hulluks ega targaks, mis kõige päält ette wõtta wõi jätta!</p>
                     </sp>
                 </div>
                 <div type="scene">
@@ -3202,7 +3203,7 @@
                     <sp who="#perenaene">
                         <speaker>Perenaene</speaker>
                         <stage>(ikka wihasemaks saades.)</stage>
-                        <p>Wõi pilkate ise ka weel. Teotuse alla olete minu lapse juba saatnud. Jändate maailma tüdrukutega. Tõistre-Manni te' ei saanud, minu tütart ei taha, nüüd jahite juba jälle kolmandaga. Raha krossi teil enam ei ole — <stage>(põrutab jalga wastu maad,)</stage> wälja minu majast!</p>
+                        <p>Wõi pilkate ise ka weel. Teotuse alla olete minu lapse juba saatnud. Jändate maailma tüdrukutega, Tõistre-Manni te' ei saanud, minu tütart ei taha, nüüd jahite juba jälle kolmandaga. Raha krossi teil enam ei ole — <stage>(põrutab jalga wastu maad,)</stage> wälja minu majast!</p>
                     </sp>
                     <sp who="#ohk">
                         <speaker>Õhk.</speaker>

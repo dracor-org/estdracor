@@ -97,6 +97,7 @@
         <revisionDesc>
             <listChange>
                 <change when="2026-09-02">Add genre and update formatting</change>
+                <change when="2026-11-30">Fix errors in OCR cleaning</change>
             </listChange>
         </revisionDesc>
     </teiHeader>
@@ -3734,7 +3735,7 @@
                 <sp who="#roosi">
                     <speaker>Roosi</speaker>
                     <stage>(tõuseb, rahustavalt)</stage>
-                    <p>Mina teid, hra Noorkikas, lõikusele ei sunni. Käsitlesin ainult õnne tingimusi... minu seisundist. Aega on... arutleme kõike veel põhjalikumalt teine kord... leiame kompromissi. Esialgu me õnnel oleksid ees hoopis piinlikumad takistused. Teil on teatavasti naine...</p>
+                    <p>Mina teid, hra Noorkikas, lõikusele ei sunni. Käsitlesin ainult õnne tingimusi... minu seisundist. Aega on... arutleme kõike veel põhjalikumalt... teine kord... leiame kompromissi. Esialgu me õnnel oleksid ees hoopis piinlikumad takistused. Teil on teatavasti naine...</p>
                 </sp>
                 <sp who="#noorkikas">
                     <speaker>Noorkikas</speaker>
@@ -5267,7 +5268,7 @@
                 </sp>
                 <sp who="#noorkikas">
                     <speaker>Noorkikas</speaker>
-                    <p>Lubage, prl. PÕlluaas... mu nimi on Rasmus Noorkikas. Olen toimetaja ja erakonnajuht. <stage>(Vaatab<pb n="120"/> kella.)</stage> Kümne minuti pärast algab juhatuse-koosolek, kus otsustatakse riigi saatus. Olen sündmuste peategur... iga silmapilk maksab raha, võib olla verd! Nii. Ja nüüd... kui teil, kõike teades, siiski häbematust jätkub mind kinni pidada, siis... siis seisan te teenistuses!</p>
+                    <p>Lubage, prl. Põlluaas... mu nimi on Rasmus Noorkikas. Olen toimetaja ja erakonnajuht. <stage>(Vaatab<pb n="120"/> kella.)</stage> Kümne minuti pärast algab juhatuse-koosolek, kus otsustatakse riigi saatus. Olen sündmuste peategur... iga silmapilk maksab raha, võib olla verd! Nii. Ja nüüd... kui teil, kõike teades, siiski häbematust jätkub mind kinni pidada, siis... siis seisan te teenistuses!</p>
                 </sp>
                 <sp who="#roosi">
                     <speaker>Roosi</speaker>
@@ -5680,7 +5681,7 @@
                 </sp>
                 <sp who="#soogenbits">
                     <speaker>Soogenbits</speaker>
-                    <p>Lõhkes... pomm lõhkes? Purustas... ja sa elad?</p>
+                    <p>Lõhkes... pomm lõhkes! Purustas... ja sa elad?</p>
                 </sp>
                 <sp who="#noorkikas">
                     <speaker>Noorkikas</speaker>

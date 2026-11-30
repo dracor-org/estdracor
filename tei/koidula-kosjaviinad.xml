@@ -105,6 +105,7 @@
             <listChange>
                 <change when="2026-09-02">Update formatting</change>
                 <change when="2026-11-22">Correct punctuation location</change>
+                <change when="2026-11-30">Fix errors in OCR cleaning</change>
             </listChange>
         </revisionDesc>
     </teiHeader>
@@ -472,7 +473,7 @@
                     </sp>
                     <sp who="#kelk">
                         <speaker>Kelk:</speaker>
-                        <p>Jumalaga, südame-õis! Enne õhtut olen tagasi! <stage>(Läheb)</stage></p>
+                        <p>Jumalaga, südame-õis! Enne õhtut olen tagasi! <stage>(Läheb.)</stage></p>
                     </sp>
                     <sp who="#eeva">
                         <speaker>Eeva</speaker>
@@ -1528,7 +1529,7 @@
                     <stage>Prits. Triinu.</stage>
                     <sp who="#rummu-jueri">
                         <speaker>Prits:</speaker>
-                        <p>Hahah! Kavalus on enam väärt kui hunnik kulda, päneb ise kitse kärneriks. Mina, Rummu-Jüri, valvan siin<pb n="207"/> peremeest Tapiku Toomast, et ta vargile ei tule, — oled esimene poiss, Trahteri Prits Treier Rakvere kihelkonnast! <stage>(Ahjust võtmeid võttes.)</stage> Tulge aga välja, sõbrakesed-riistakesed, ööde armsad abilised! <stage>(Läheb laua juurde.)</stage> Võtame enne ruttu jõudu, pärast pole enam aega! Kus mu pudel jäi — kas kallis Tooma-onu ta, valgeks kahvatanud looma, jälle tagasi pani? <stage>(Pudeliga.)</stage> Sina, va sarviline! Nüüd on jälle minu oma? See on üks põrgumäng siin majas täna!</p>
+                        <p>Hahah! Kavalus on enam väärt kui hunnik kulda, paneb ise kitse kärneriks. Mina, Rummu-Jüri, valvan siin<pb n="207"/> peremeest Tapiku Toomast, et ta vargile ei tule, — oled esimene poiss, Trahteri Prits Treier Rakvere kihelkonnast! <stage>(Ahjust võtmeid võttes.)</stage> Tulge aga välja, sõbrakesed-riistakesed, ööde armsad abilised! <stage>(Läheb laua juurde.)</stage> Võtame enne ruttu jõudu, pärast pole enam aega! Kus mu pudel jäi — kas kallis Tooma-onu ta, valgeks kahvatanud looma, jälle tagasi pani? <stage>(Pudeliga.)</stage> Sina, va sarviline! Nüüd on jälle minu oma? See on üks põrgumäng siin majas täna!</p>
                     </sp>
                     <sp who="#triinu">
                         <speaker>Triinu:</speaker>
@@ -1577,7 +1578,7 @@
                     <stage>Prits (üksi).</stage>
                     <sp who="#rummu-jueri">
                         <speaker>Prits:</speaker>
-                        <p>Et sa paika ära seenetaksid! Va tüdruku-naru! Nagu pigi mu küljes kinni, et tõuka jalaga! Töösse nüüd! Ruttu, ruttu. <stage>(Läheb kambri ja tuleb sukasäärega tagasi.)</stage> Soo! Nüüd on ta kõigest kiusatusest paigal, et kurivaim teda mu küüsist ei kisu, nagu lubasin, ja jumala teod on imelikud! Küll Riinuke-roosike homme oma tunnistab, kui kosjaviinaga tuleb! Edasi nüüd! <stage>(Lõhub kapi ja kirstu lahti.)</stage> Lurjuse-sabad! Paljalt kolmsada rubla! Kas see minu vaeva maksab?. Ohoh! Pantpaberid — sosososoo! maksab ikka siiski! Hahahaa! Homme leiate kalli väimehe jäljed eest. Tühjad narud! Ei maksa tööd! Siidirätikud — preesid? Pistan tasku! Kes pergel sealt tuleb? Ei jäta inimest ametisse rahule!</p>
+                        <p>Et sa paika ära seenetaksid! Va tüdruku-naru! Nagu pigi mu küljes kinni, et tõuka jalaga! Töösse nüüd! Ruttu, ruttu. <stage>(Läheb kambri ja tuleb sukasäärega tagasi.)</stage> Soo! Nüüd on ta kõigest kiusatusest paigal, et kurivaim teda mu küüsist ei kisu, nagu lubasin, ja jumala teod on imelikud! Küll Riinuke-roosike homme oma tunnistab, kui kosjaviinaga tuleb! Edasi nüüd! <stage>(Lõhub kapi ja kirstu lahti.)</stage> Lurjuse-sabad! Paljalt kolmsada rubla! Kas see minu vaeva maksab? Ohoh! Pantpaberid — sosososoo! maksab ikka siiski! Hahahaa! Homme leiate kalli väimehe jäljed eest. Tühjad narud! Ei maksa tööd! Siidirätikud — preesid? Pistan tasku! Kes pergel sealt tuleb? Ei jäta inimest ametisse rahule!</p>
                     </sp>
                 </div>
                 <div type="scene">
@@ -1683,7 +1684,7 @@
                     <stage>Endised. Triinu.</stage>
                     <sp who="#triinu">
                         <speaker>Triinu:</speaker>
-                        <p>Siin see Kosjapudel —— püha Ristus! Rits! Mis te teete ta vaesega? Jätke ta rahule! Oh mu vaene, armas peigmees!</p>
+                        <p>Siin see kosjapudel —— püha Ristus! Rits! Mis te teete ta vaesega? Jätke ta rahule! Oh mu vaene, armas peigmees!</p>
                     </sp>
                     <sp who="#eeva">
                         <speaker>Eeva:</speaker>
@@ -1732,7 +1733,7 @@
                     </sp>
                     <sp who="#kelk">
                         <speaker>Kelk:</speaker>
-                        <p>Aga, Tapiku taat, kuidas sina siia öösel temaga?.. Sa lubasid teda ju varsti ära tunda?</p>
+                        <p>Aga, Tapiku taat, kuidas sina siia öösel temaga?... Sa lubasid teda ju varsti ära tunda?</p>
                     </sp>
                     <sp who="#toomas">
                         <speaker>Toomas:</speaker>
@@ -1749,7 +1750,7 @@
                     </sp>
                     <sp who="#mall">
                         <speaker>Mall:</speaker>
-                        <p>Mina? Oh sa herits! Oh sina, pagana valelik! Ja sina niisugune loll ka uskuma. Kas ma seda enne iial olen teinud? Aga Eeva? Oh mw väeti laps! Seda teotust minu vaese ihu ei kannata! Mina olen ükskord tasane ja pehme naine — aga ta oli nii vaga ja peenike.</p>
+                        <p>Mina? Oh sa herits! Oh sina, pagana valelik! Ja sina niisugune loll ka uskuma. Kas ma seda enne iial olen teinud? Aga Eeva? Oh mu väeti laps! Seda teotust minu vaese ihu ei kannata! Mina olen ükskord tasane ja pehme naine — aga ta oli nii vaga ja peenike.</p>
                     </sp>
                     <sp who="#eeva">
                         <speaker>Eeva:</speaker>
@@ -1853,7 +1854,7 @@
                     </sp>
                     <sp who="#kelk">
                         <speaker>Kelk:</speaker>
-                        <p>Armas ema, sa näed ise, kuidas nad teda austavad, ja kui see lugu kuulsaks saab ja kui nad küsivad: kes ta on siis, see Toomäs? Ja kuidas välja näeb? —</p>
+                        <p>Armas ema, sa näed ise, kuidas nad teda austavad, ja kui see lugu kuulsaks saab ja kui nad küsivad: kes ta on siis, see Toomas? Ja kuidas välja näeb? —</p>
                     </sp>
                     <sp who="#eeva">
                         <speaker>Eeva:</speaker>
